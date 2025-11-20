@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 0px;
+  margin-top: 50px;
+  background: linear-gradient(rgba(0, 0, 255, 0.435), blue);
+  border-radius: 25px;
+}
+body {
+  background-color: rgba(0, 0, 0, 0.74);
+  color: white;
+}
+.container form {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  width: 85%;
+  padding: 20px 0px;
+  border-radius: 35px;
+  margin-bottom: 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.container form input::placeholder {
+  color: darkblue;
+}
+.container form input {
+  width: 90%;
+  padding: 20px 10px;
+  border-radius: 35px;
+  border: none;
+  font-size: 15px;
+  outline: none;
+}
+
+.container form .btn button {
+  padding: 20px;
+  border-radius: 35px;
+  border: none;
+  color: darkblue;
+  background-color: white;
+}
+
+.container .images {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container .images .foto {
+  width: 50%;
+  margin: 0 auto;
+}
+
+.container .images .foto img {
+  width: 100%;
+}
+
+.container .images .gradus span{
+    font-size: 80px;
+    color: white;
+}
+
+.container .images .sityName{
+    font-size: 50px;
+    color: white;
+}
+
+.container .prosentWeather{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+
+.container .prosentWeather .row1{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.container .prosentWeather .row1 .box{
+    display: flex;
+    flex-wrap: wrap;
+}
+.container .prosentWeather .row1 img{
+    width: 50%;
+    border-radius: 50%;
+}
+
+
+.container .prosentWeather .row{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.container .prosentWeather .row .box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.container .prosentWeather .row img{
+    width: 50%;
+    border-radius: 50%;
+}
